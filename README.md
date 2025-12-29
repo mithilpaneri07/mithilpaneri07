@@ -1,7 +1,7 @@
-#About Me:
+#🚀About Me:
 🔭 Working on: AI & Machine Learning, NLP projects<br>🤝 Open to collaborate: Open-source, hackathons, innovative tech ideas<br>🌱 Learning: New AI/ML tools, libraries & frameworks<br>💬 Ask me about: Python, ML basics, open source<br>⚡ Fun fact: 2nd Year CSE student at Techno India NJR, always learning & building 🚀
 
-
+S
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_mithil.paneri64_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mithil-paneri) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mithilpaneri@gmail.com) 
 
